@@ -39,15 +39,24 @@
 - **[C-LISP](https://github.com/wangxi223/C-LISP)** `C11` `ncursesw` — 纯 C 从零实现的 LISP 解释器，覆盖完整 REPL 闭环与词法闭包，提供命令行与全屏 TUI 双入口。
 - **[LiangXi_LuoGu](https://github.com/wangxi223/LiangXi_LuoGu)** `C++17` — 洛谷算法与数据结构练习仓，已收录 98 份题解，每 AC 一题一次提交，与 `STUDY_OS` 课件配套。
 
-### Tech Stack · 技术栈
+### 🧰 Technologies & Tools · 技术栈
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-light.svg" />
-    <img alt="Tech Stack: C, C++, Rust, TypeScript, Python, HTML, CSS, Git, CMake, VS Code, Linux, Cloudflare" src="./assets/tech-light.svg" height="44" />
-  </picture>
-</p>
+![OS: Windows 11](./assets/badges/os-windows11.svg)
+![OS: Linux](./assets/badges/os-linux.svg)
+
+![Editor: Visual Studio Code](./assets/badges/editor-vscode.svg)
+![Tool: Git](./assets/badges/tool-git.svg)
+![Build: CMake](./assets/badges/tool-cmake.svg)
+![Cloud: Cloudflare](./assets/badges/tool-cloudflare.svg)
+![Blog: Hexo](./assets/badges/tool-hexo.svg)
+
+![Code: C](./assets/badges/code-c.svg)
+![Code: C++](./assets/badges/code-cpp.svg)
+![Code: Rust](./assets/badges/code-rust.svg)
+![Code: TypeScript](./assets/badges/code-ts.svg)
+![Code: Python](./assets/badges/code-python.svg)
+![Web: HTML5](./assets/badges/web-html.svg)
+![Web: CSS3](./assets/badges/web-css.svg)
 
 ### Activity · 数据概览
 

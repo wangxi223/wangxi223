@@ -29,7 +29,7 @@ jobs:
 
       - name: Validate generated SVGs
         run: |
-          python -c "import xml.etree.ElementTree as ET, glob; [ET.parse(f) for f in sorted(glob.glob('assets/*.svg'))]; print('All SVGs valid XML')"
+          python -c "import xml.etree.ElementTree as ET, glob; [ET.parse(f) for f in sorted(glob.glob('assets/**/*.svg', recursive=True))]; print('All SVGs valid XML')"
 
       - name: Commit updated SVGs if changed
         run: |
