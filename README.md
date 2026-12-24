@@ -44,9 +44,11 @@
 ![OS: Windows 11](./assets/badges/os-windows11.svg)
 ![OS: Linux](./assets/badges/os-linux.svg)
 
+![IDE: PyCharm](./assets/badges/ide-pycharm.svg)
 ![Editor: Visual Studio Code](./assets/badges/editor-vscode.svg)
-![Tool: Git](./assets/badges/tool-git.svg)
+![Toolchain: MSYS2](./assets/badges/tool-msys2.svg)
 ![Build: CMake](./assets/badges/tool-cmake.svg)
+![Tool: Git](./assets/badges/tool-git.svg)
 ![Cloud: Cloudflare](./assets/badges/tool-cloudflare.svg)
 ![Blog: Hexo](./assets/badges/tool-hexo.svg)
 
